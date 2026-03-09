@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#0d1419" rx="20"/>
+  <circle cx="64" cy="64" r="45" fill="#1a3d7c" stroke="#00ff88" stroke-width="2"/>
+  <!-- 经线 -->
+  <ellipse cx="64" cy="64" rx="45" ry="15" fill="none" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <ellipse cx="64" cy="64" rx="45" ry="30" fill="none" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <ellipse cx="64" cy="64" rx="20" ry="45" fill="none" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <!-- 纬线 -->
+  <line x1="19" y1="64" x2="109" y2="64" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <line x1="25" y1="40" x2="103" y2="40" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <line x1="25" y1="88" x2="103" y2="88" stroke="#00ff88" stroke-width="1" opacity="0.5"/>
+  <!-- 中国 -->
+  <path d="M55,55 Q60,50 70,55 Q80,60 75,70 Q70,80 60,75 Q50,70 55,55" fill="#ff3333" opacity="0.7"/>
+  <text x="64" y="118" text-anchor="middle" fill="#ffffff" font-size="12" font-family="Arial">Earth Explorer</text>
+</svg>

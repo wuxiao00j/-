@@ -1,0 +1,31 @@
+# Godot 4 .gitignore
+
+# Godot-specific
+.godot/
+*.tmp
+*.import
+
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+android/build/
+exports/
+*.apk
+*.aab
+
+# User-specific
+*.cfg.user
+
+# Large Android build files
+*.aar
+*.jar
+earth_explorer/android/build/libs/
